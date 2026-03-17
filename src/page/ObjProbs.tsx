@@ -3,19 +3,24 @@ import { Objret } from '../App'
 
 
 interface carProbs {
-    values : Objret
+    values: Objret
 }
-const ObjProbs = ({values} : carProbs) => {
-  return (
-    <>
-    <h4>{values.carImage}</h4>
-    <h4>{values.model}</h4>
-    <h4>{values.name}</h4>
-    <h4>{values.price}</h4>
-    <h4>{values.year}</h4>
-
-    </>
-  )
+const ObjProbs = ({ values }: carProbs) => {
+    return (
+        <>
+            <div>
+                <div className="card ">
+                    <img src={values.carImage} className="card-img-top" alt={values.name} />
+                    <div className="card-body">
+                        <h4 className='text-warning card-text'>{values.model}</h4>
+                        <h4 className='card-text'>{values.name}</h4>
+                        <h4 className='card-text'>{values.price}</h4>
+                        <h4 className='card-text'>{values.year}</h4>
+                    </div>
+                </div>
+            </div>
+        </>
+    )
 }
 
 export default ObjProbs
